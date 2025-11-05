@@ -1,0 +1,76 @@
+# ---- Rider / JetBrains ----
+.idea/
+*.sln.iml
+
+# ---- Visual Studio / .NET ----
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+**/bin/
+**/obj/
+**/out/
+
+# Logs
+*.log
+logs/
+**/Logs/
+
+# ---- Configuration / Secrets ----
+.env
+secrets.json
+**/secrets.json
+appsettings.*.local.json
+appsettings.Development.json    # optional: ignore if it contains secrets
+UserSecrets/
+.vscode/
+*.launchSettings.json.backup
+
+# ---- OS / misc ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---- Node / UI (React, Vite, etc.) ----
+ui/node_modules/
+ui/dist/
+ui/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# ---- Docker / CI ----
+**/Dockerfile.local
+**/.dockerignore
+docker-compose.override.yml
+*.pid
+*.seed
+*.tar
+*.bak
+*.tmp
+
+# ---- Coverage / Test Artifacts ----
+*.coverage
+*.coveragexml
+coverage/
+TestResults/
+*.trx
+
+# ---- Infra / IaC ----
+infra/.terraform/
+infra/terraform.tfstate*
+infra/.terragrunt-cache/
+infra/*.tfvars
+infra/*.auto.tfvars
+infra/**/plan.out
+
+# ---- Python / tooling (optional) ----
+__pycache__/
+*.pyc
+
